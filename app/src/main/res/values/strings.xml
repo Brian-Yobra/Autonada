@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoNoda</string>
+    <string name="accessibility_description">Service to automate USSD interactions for AutoNoda.</string>
+</resources>
